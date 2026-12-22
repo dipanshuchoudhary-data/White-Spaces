@@ -1,0 +1,29 @@
+# Secrets & local env
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Local runtime state (AI draft/approval persistence)
+backend/data/draft_store.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
